@@ -1,0 +1,2 @@
+RestServer直接发布数据库为json格式提供方法 
+RestSerRestServer直接发布数据库为json格式 支持MySQL,SqlServer,Oracle直接发布为Rest服务， 返回json格式宫客户端 
